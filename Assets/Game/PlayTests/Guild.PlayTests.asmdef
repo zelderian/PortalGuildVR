@@ -1,0 +1,20 @@
+{
+  "name": "Guild.PlayTests",
+  "rootNamespace": "Guild.Tests",
+  "references": [
+    "Guild.Game",
+    "Unity.XR.Interaction.Toolkit",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner",
+    "Unity.Netcode.Runtime"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "includePlatforms": [],
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ]
+}
